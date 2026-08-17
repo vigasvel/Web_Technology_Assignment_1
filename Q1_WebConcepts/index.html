@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Understanding the World Wide Web</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Understanding the World Wide Web</h1>
+    <p>A beginner's guide for our new institution website</p>
+  </header>
+
+  <nav>
+    <a href="#internet">Internet</a>
+    <a href="#network">Network</a>
+    <a href="#url">URL</a>
+    <a href="#domain">Domain</a>
+    <a href="#browser">Browser/Server</a>
+    <a href="#working">How a Website Works</a>
+    <a href="#scripting">Client vs Server</a>
+  </nav>
+
+  <main>
+
+    <section id="internet">
+      <h2>1. Internet Overview</h2>
+      <p>The <strong>Internet</strong> is a global network of interconnected computers that
+      communicate using a common set of protocols (TCP/IP). It allows devices anywhere in the
+      world to exchange data, share resources, and communicate in real time.</p>
+      <img src="images/internet-overview.png" alt="Diagram showing globally connected computers">
+    </section>
+
+    <section id="network">
+      <h2>2. Fundamental Computer Network Concepts</h2>
+      <ul>
+        <li><strong>Node:</strong> Any device connected to the network (computer, router, server).</li>
+        <li><strong>Protocol:</strong> A set of rules governing data exchange (e.g., TCP/IP, HTTP).</li>
+        <li><strong>IP Address:</strong> A unique numerical identifier assigned to each device.</li>
+        <li><strong>LAN / WAN:</strong> Local Area Network (small area) vs Wide Area Network (large area, like the Internet).</li>
+        <li><strong>Bandwidth:</strong> The data transfer capacity of a network connection.</li>
+      </ul>
+      <img src="images/network-diagram.png" alt="Basic computer network diagram">
+    </section>
+
+    <section id="url">
+      <h2>3. URL and its Structure</h2>
+      <p>A <strong>URL (Uniform Resource Locator)</strong> is the address used to locate a resource on the web.</p>
+      <pre>https://www.kpriet.ac.in/admissions/index.html#form</pre>
+      <table border="1">
+        <tr><th>Part</th><th>Example</th><th>Meaning</th></tr>
+        <tr><td>Scheme/Protocol</td><td>https://</td><td>Method used to access the resource</td></tr>
+        <tr><td>Host / Domain</td><td>www.kpriet.ac.in</td><td>Server where the resource is located</td></tr>
+        <tr><td>Path</td><td>/admissions/index.html</td><td>Specific file/location on the server</td></tr>
+        <tr><td>Fragment</td><td>#form</td><td>Specific section within the page</td></tr>
+      </table>
+    </section>
+
+    <section id="domain">
+      <h2>4. Domain Name</h2>
+      <p>A <strong>Domain Name</strong> (e.g., <code>kpriet.ac.in</code>) is a human-readable
+      address that maps to a numeric IP address using the Domain Name System (DNS), making
+      websites easy to remember and access.</p>
+    </section>
+
+    <section id="browser">
+      <h2>5. Web Browsers and Web Servers</h2>
+      <p><strong>Web Browser:</strong> Client software (Chrome, Firefox, Edge) used to request and
+      display web pages to the user.</p>
+      <p><strong>Web Server:</strong> Software/hardware (e.g., Apache, Nginx) that stores web pages
+      and responds to browser requests by sending back the requested content.</p>
+    </section>
+
+    <section id="working">
+      <h2>6. Working Principle of a Website</h2>
+      <ol>
+        <li>User types a URL in the browser.</li>
+        <li>Browser sends an HTTP request to the DNS server to resolve the domain to an IP address.</li>
+        <li>Browser sends an HTTP request to the web server at that IP address.</li>
+        <li>Web server processes the request and sends back an HTTP response (HTML, CSS, JS, etc.).</li>
+        <li>Browser renders the received content and displays the web page.</li>
+      </ol>
+    </section>
+
+    <section id="scripting">
+      <h2>7. Client-side vs Server-side Scripting</h2>
+      <table border="1">
+        <tr><th>Client-side Scripting</th><th>Server-side Scripting</th></tr>
+        <tr><td>Executed in the user's browser</td><td>Executed on the web server</td></tr>
+        <tr><td>Examples: JavaScript, CSS</td><td>Examples: PHP, Node.js, Python (Django)</td></tr>
+        <tr><td>Reduces server load</td><td>Can access databases directly</td></tr>
+        <tr><td>Source code visible to user</td><td>Source code hidden from user</td></tr>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Prepared by Vigasvel R (24CS241) &mdash; U21CS501 Web Technology, Assignment I, Q1</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+
+body { color: #222; }
+
+/* ---------- Hero / Background & Borders ---------- */
+.hero {
+  background: linear-gradient(135deg, #d76d77, #ffaf7b);
+  min-height: 90vh;
+  color: #fff;
+  padding: 20px 40px;
+  border-bottom: 6px solid #b34a5a;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.logo { font-size: 1.5rem; font-weight: bold; }
+.logo span { color: #ffe3d3; }
+
+.navbar ul { list-style: none; display: flex; gap: 25px; }
+.navbar ul li a { color: #fff; text-decoration: none; font-weight: 500; }
+.navbar ul li a:hover { text-decoration: underline; }
+
+.hero-text {
+  text-align: center;
+  margin-top: 100px;
+  animation: fadeInUp 1.2s ease-out;
+}
+
+.hero-text h1 { font-size: 3rem; margin-bottom: 15px; text-shadow: 2px 2px 6px rgba(0,0,0,0.3); }
+.hero-text p { font-size: 1.2rem; margin-bottom: 25px; }
+
+.cta-btn {
+  padding: 14px 35px;
+  background: #fff;
+  color: #d76d77;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Collections: multi-column layout ---------- */
+.collections { padding: 60px 40px; text-align: center; background: #faf7f5; }
+.collections h2 { margin-bottom: 30px; color: #333; font-size: 2rem; }
+
+.columns {
+  column-count: 3;
+  column-gap: 25px;
+}
+
+.card {
+  break-inside: avoid;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover { transform: translateY(-6px); }
+.card img { width: 100%; display: block; height: 220px; object-fit: cover; }
+.card h3 { padding: 12px 15px 5px; color: #333; }
+.card p { padding: 0 15px 15px; color: #666; font-size: 0.9rem; }
+
+/* ---------- Offer / Text effects ---------- */
+.offer {
+  text-align: center;
+  padding: 50px 20px;
+  background: #1f1f1f;
+  color: #fff;
+}
+
+.glow-text {
+  font-size: 2.2rem;
+  color: #ffaf7b;
+  text-shadow: 0 0 10px #ffaf7b, 0 0 20px #ff7b54;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+/* ---------- About ---------- */
+.about { padding: 60px 40px; max-width: 800px; margin: 0 auto; text-align: center; }
+.about h2 { margin-bottom: 15px; color: #333; }
+.about p { color: #555; line-height: 1.7; }
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #d76d77;
+  color: #fff;
+}
+
+.media-note { font-size: 0.8rem; color: #888; font-style: italic; }
+.media-note.center { text-align: center; margin: 10px 0; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .columns { column-count: 1; }
+  .navbar ul { gap: 12px; }
+  .hero-text h1 { font-size: 2rem; }
+}

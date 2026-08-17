@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Admission Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>College Admission Form</h1>
+    <p class="subtitle">Fill in your details carefully. Fields marked * are required.</p>
+
+    <video controls width="100%" class="intro-video" poster="images/sample-id-card.png">
+      <source src="media/admission-guide.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <form action="#" method="post">
+
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <div class="form-row">
+          <label for="fullname">Full Name *</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-row">
+          <label for="dob">Date of Birth *</label>
+          <input type="date" id="dob" name="dob" required>
+        </div>
+
+        <div class="form-row">
+          <label>Gender *</label>
+          <div class="radio-group">
+            <label><input type="radio" name="gender" value="male" required> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="photo">Upload Photo</label>
+          <input type="file" id="photo" name="photo" accept="image/*">
+        </div>
+
+        <div class="form-row">
+          <label>Sample ID Card Format</label>
+          <img src="images/sample-id-card.png" alt="Sample ID card preview" class="preview-img">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Contact Details</legend>
+
+        <div class="form-row">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+        </div>
+
+        <div class="form-row">
+          <label for="address">Address</label>
+          <textarea id="address" name="address" rows="3" placeholder="Enter your full address"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Academic Details</legend>
+
+        <div class="form-row">
+          <label for="course">Course Applying For *</label>
+          <select id="course" name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="cse">B.E. Computer Science</option>
+            <option value="ece">B.E. Electronics</option>
+            <option value="mech">B.E. Mechanical</option>
+            <option value="it">B.Tech Information Technology</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="marks">Marks Obtained (%) *</label>
+          <input type="number" id="marks" name="marks" min="0" max="100" step="0.01" required>
+        </div>
+
+        <div class="form-row">
+          <label for="dor">Preferred Range (Percentile)</label>
+          <input type="range" id="dor" name="dor" min="0" max="100" value="60">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Declaration</legend>
+        <div class="form-row checkbox-row">
+          <label>
+            <input type="checkbox" name="declaration" required>
+            I hereby declare that the above information is true to the best of my knowledge.
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit">Submit Application</button>
+        <button type="reset">Reset</button>
+      </div>
+
+    </form>
+  </div>
+
+</body>
+</html>
